@@ -21,7 +21,6 @@ class ProductSerializer(serializers.ModelSerializer):
     created_by_username = serializers.CharField(
         source="created_by.username", read_only=True, allow_null=True
     )
-
     class Meta:
         model = Product
         fields = (
